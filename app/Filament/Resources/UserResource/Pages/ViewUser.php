@@ -12,7 +12,7 @@ class ViewUser extends ViewRecord
 
     public function getTitle(): string
     {
-        return 'View' . $this->record->number;
+        return 'View ' . $this->record->name;
     }
 
     protected function getHeaderActions(): array
